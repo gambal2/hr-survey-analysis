@@ -173,7 +173,7 @@ details.more>summary{list-style:none}details.more>summary::-webkit-details-marke
 .hero .badge{border-radius:50%;width:clamp(132px,12vw,164px)}
 .scene{min-width:0}.ask{display:flex;align-items:flex-start;gap:14px;min-height:4em}.ask b{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;color:var(--deep);background:linear-gradient(140deg,var(--gold-lt),var(--gold) 50%,var(--mint));font:700 1.2rem/1 var(--display)}
 .ask p{font:500 clamp(1.15rem,1.7vw,1.45rem)/1.3 var(--display);color:#fff;padding-top:6px}
-#dots{display:block;width:100%;height:clamp(300px,34vw,450px)}
+#people{display:grid;grid-template-rows:repeat(5,auto);grid-auto-flow:column;grid-auto-columns:1fr;gap:clamp(8px,1vw,14px) clamp(3px,.6vw,8px);padding:14px 0 26px}#people svg{display:block;width:100%;height:auto;transition:fill .6s ease}
 .cols{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(143,196,189,.45);padding-top:10px;text-align:center;line-height:1.25;font-size:.92rem;color:var(--muted)}.cols b{display:block;font:700 1.55rem/1.15 var(--display);font-variant-numeric:tabular-nums}
 .cols li:nth-child(1) b{color:var(--sd)}.cols li:nth-child(2) b{color:var(--d)}.cols li:nth-child(3) b{color:var(--a4)}.cols li:nth-child(4) b{color:#74bdb9}
 .steps{display:flex;align-items:center;gap:10px;margin-top:18px}.steps p{color:var(--muted);font-size:.95rem;line-height:1.4;margin-left:6px}
@@ -214,9 +214,9 @@ details.more>summary{list-style:none}details.more>summary::-webkit-details-marke
 <ul class="tags" aria-label="Tools used"><li><img src="data:image/png;base64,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" alt="">Python</li><li><svg viewBox="250 50 725 1100" aria-hidden="true"><path fill="#fff" d="M250 325h125v825h-125zM450 100h125v250h-125zM450 625h125v250h-125zM650 300h125v250h-125zM650 825h125v250h-125zM850 50h125v825h-125z"/><path fill="#fac02e" d="M450 425h125v125h-125z"/><path fill="#ff4181" d="M650 625h125v125h-125z"/></svg>pandas</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#8fc4bd" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-5 4 3 5-7" stroke="#dcc48d"/></svg>matplotlib</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="15" height="18" rx="2" fill="#4f9c9a"/><path d="M14.500 3v18M7 9h15M7 15h15" stroke="#10191d" stroke-width="1.2"/><rect x="1" y="7" width="11" height="10" rx="1.500" fill="#1d6f42"/><path d="M4 9.500l5 5M9 9.500l-5 5" stroke="#fff" stroke-width="1.800" stroke-linecap="round"/></svg>Excel</li></ul>
 <div class="cta main"><a class="btn pri" href="#objective-1">See how I solved it</a><a class="btn sec" href="HR%20Survey%20Analysis.ipynb" download>Download notebook <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg></a><a class="btn sec" href="https://maven-datasets.s3.amazonaws.com/Employee+Survey+Responses/Employee+Survey+Responses.zip">Download dataset <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg></a></div></div>
 <div class="scene"><div class="ask"><b id="q-n"></b><p id="q-t"></p></div>
-<canvas id="dots" role="img"></canvas>
+<div id="people" role="img"></div>
 <ul class="cols"><li><b></b>Strongly disagree</li><li><b></b>Disagree</li><li><b></b>Agree</li><li><b></b>Strongly agree</li></ul>
-<div class="steps"><button class="round" id="prev" type="button" aria-label="Previous question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.500 5l-8 7 8 7z"/></svg></button><button class="round" id="pp" type="button"></button><button class="round" id="next" type="button" aria-label="Next question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.500 5l8 7-8 7z"/></svg></button><p>Each dot is one real answer. The people fill from the base up, from disagree to agree.</p></div></div>
+<div class="steps"><button class="round" id="prev" type="button" aria-label="Previous question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.4 4.6L8 12l7.4 7.4 1.9-1.9L11.8 12l5.5-5.5z"/></svg></button><button class="round" id="pp" type="button"></button><button class="round" id="next" type="button" aria-label="Next question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 4.6L16 12l-7.4 7.4-1.9-1.9L12.200 12 6.7 6.5z"/></svg></button><p>Each person stands for 1% of the answers to this question.</p></div></div>
 </div></section>
 <div class="band"><div><!-- decorative repeat of the ten statements --><span>I know what is expected of me at work</span><span>At work, I have the opportunity to do what I do best every day</span><span>In the last seven days, I have received recognition or praise for doing good work</span><span>My supervisor, or someone at work, seems to care about me as a person</span><span>The mission or purpose of our organization makes me feel my job is important</span><span>I have a best friend at work</span><span>This last year, I have had opportunities at work to learn and grow</span><span>My supervisor holds employees accountable for performance</span><span>My department is inclusive and demonstrates support of a diverse workforce</span><span>Overall I am satisfied with my job</span><span aria-hidden="true">I know what is expected of me at work</span><span aria-hidden="true">At work, I have the opportunity to do what I do best every day</span><span aria-hidden="true">In the last seven days, I have received recognition or praise for doing good work</span><span aria-hidden="true">My supervisor, or someone at work, seems to care about me as a person</span><span aria-hidden="true">The mission or purpose of our organization makes me feel my job is important</span><span aria-hidden="true">I have a best friend at work</span><span aria-hidden="true">This last year, I have had opportunities at work to learn and grow</span><span aria-hidden="true">My supervisor holds employees accountable for performance</span><span aria-hidden="true">My department is inclusive and demonstrates support of a diverse workforce</span><span aria-hidden="true">Overall I am satisfied with my job</span></div></div>
 <section class="data" id="dataset"><div class="wrap"><div class="rv"><h2>About the dataset</h2>
@@ -1009,103 +1009,33 @@ tabs.forEach((t, i) => {
 const rest = new IntersectionObserver(es => es.forEach(e => e.target.style.animationPlayState = e.isIntersecting ? "" : "paused"));
 $$(".stage,.flow,.aura i,.band div").forEach(n => rest.observe(n));
 
-/* Hero: every answer is a particle. They swirl into a galaxy with one arm per answer, then form three people filled from the base up. */
+/* Hero: 100 people, each standing for 1% of the answers. Only their colour changes. */
 (() => {
-  const cv = $("#dots"), c = cv.getContext("2d"), all = D.counts["All departments"], MAX = Math.max(...all.map(sum)), nums = $$(".cols b");
-  const MOVE = 3400, HOLD = 4200, TAU = Math.PI * 2, clamp = v => Math.max(0, Math.min(1, v)), ease = v => { v = clamp(v); return v * v * v * (v * (v * 6 - 15) + 10); };
-  let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
-
-  // Points on the front of three busts, evenly spaced; the spacing is solved so there is one point per answer
-  function bust(d) {
-    const pts = [];
-    [[0, .55, 1], [-1.16, -.3, .9], [1.16, -.3, .9]].forEach(([ox, oz, s]) => {
-      const row = (y, a, b) => { const len = Math.PI * 1.15 * (a + b) / 2 * s, n = Math.max(1, Math.round(len / d)), off = rnd(); for (let i = 0; i < n; i++) { const t = -.24 + (i + off) / n * (Math.PI * 1.15); pts.push([ox + Math.cos(t) * a * s, y, oz + Math.sin(t) * b * s]); } };
-      for (let y = 0; y < 1.12 * s; y += d * .92) { const k = y / (1.12 * s), a = .74 * Math.sqrt(Math.max(0, 1 - k ** 3.4)); row(y, a, a * .55); }
-      for (let p = d * .5 / .37; p < Math.PI; p += d * .92 / (.37 * s)) row((1.5 - Math.cos(p) * .37) * s, .37 * Math.sin(p), .37 * Math.sin(p));
-    });
-    return pts;
-  }
-  const bodies = all.map(counts => {
-    const n = sum(counts); let lo = .02, hi = .3; for (let i = 0; i < 24; i++) { const mid = (lo + hi) / 2; bust(mid).length >= n ? lo = mid : hi = mid; }
-    return bust(lo).map(p => [rnd(), p]).sort((a, b) => a[0] - b[0]).slice(0, n).map(a => a[1]);
+  const box = $("#people"), all = D.counts["All departments"], nums = $$(".cols b"), HOLD = 6000;
+  const people = Array.from({length: 100}, (_, i) => {
+    const s = document.createElementNS("http://www.w3.org/2000/svg", "svg"); s.setAttribute("viewBox", "0 0 20 34");
+    s.innerHTML = '<circle cx="10" cy="7" r="5.5"/><path d="M1.5 32V23a8.5 8.5 0 0 1 17 0v9a1.5 1.5 0 0 1-1.5 1.5H3A1.5 1.5 0 0 1 1.5 32z"/>';
+    s.style.transitionDelay = Math.floor(i / 5) * 15 + "ms"; box.append(s); return s;
   });
-  const TOP = 1.87, dots = Array.from({length: MAX}, () => ({p: [0, 1, 0], op: [0, 1, 0], h: 0, r: rnd(), j: rnd() - .5, k: rnd() - .5, c: 0, oc: 0, on: 0, was: 0}));
-
-  const sprites = COLORS.map((hex, i) => {
-    const s = document.createElement("canvas"); s.width = s.height = 64; const g = s.getContext("2d"), f = g.createRadialGradient(32, 32, 0, 32, 32, 32), hue = i === 3 ? "#3f9f9f" : hex;
-    f.addColorStop(0, ["#ffd9bd", "#fff3d0", "#e2fbf6", "#86dcdb"][i]); f.addColorStop(.3, hue); f.addColorStop(.44, hue); f.addColorStop(.52, hue + "38"); f.addColorStop(1, hue + "00"); g.fillStyle = f; g.fillRect(0, 0, 64, 64); return s;
-  });
-
-  let q = 0, W = 0, H = 0, tr = 0, clock = 0, last = 0, frame = 0, playing = !still, seen = false, px = 0, py = 0, mx = -999, my = -999, yaw = 0, pitch = 0, from = [0, 0, 0, 0];
-
-  // Give each particle an answer: ranked by height for the people, spread along an arm for the galaxy
-  function deal() {
-    const counts = all[q], total = sum(counts), edge = counts.map((n, k) => sum(counts.slice(0, k + 1))), at = [0, 0, 0, 0];
-    dots.forEach((d, i) => { d.oc = d.c; d.was = d.on; d.on = i < total ? 1 : 0; d.op = d.p; if (d.on) { d.p = bodies[q][i]; d.h = d.p[1] / TOP; } });
-    dots.slice(0, total).sort((a, b) => a.h - b.h || a.r - b.r).forEach((d, i) => { d.c = edge.findIndex(e => i < e); });
-    dots.slice(0, total).sort((a, b) => a.r - b.r).forEach(d => {
-      const f = (at[d.c]++ + .5) / counts[d.c], r = .2 + 1.45 * Math.sqrt(f), a = d.c * TAU / 4 + r * 1.75 + d.j * (.95 - .22 * r);
-      d.ga = a; d.gr = r; d.gy = d.k * .26 * (1.5 - r * .5);
-    });
+  // Whole people that always add up to 100: round down, then give the rest to the largest remainders
+  function share(c) {
+    const raw = c.map(n => n / sum(c) * 100), out = raw.map(Math.floor);
+    raw.map((v, k) => [v - out[k], k]).sort((x, y) => y[0] - x[0]).slice(0, 100 - sum(out)).forEach(([, k]) => out[k]++);
+    return out;
   }
-  function draw() {
-    const u = still ? 1 : tr / MOVE, unit = Math.min(W / 4.5, H / 2.25), cx = W / 2, base = H - unit * .2, spin = clock * .00085;
-    const turn = still ? 0 : Math.sin(clock * .00045) * .27 + yaw, cy = Math.cos(turn), sy = Math.sin(turn), tilt = .98 + pitch, ct = Math.cos(tilt), st = Math.sin(tilt);
-    c.clearRect(0, 0, W, H);
-    // Floor glow, plus a ripple as the people land
-    c.save(); c.translate(cx, base + unit * .03); c.scale(1, .16);
-    const fl = c.createRadialGradient(0, 0, 0, 0, 0, unit * 2); fl.addColorStop(0, "rgba(143,196,189,.3)"); fl.addColorStop(1, "rgba(143,196,189,0)"); c.fillStyle = fl; c.beginPath(); c.arc(0, 0, unit * 2, 0, TAU); c.fill();
-    if (!still) for (const lag of [0, .1]) { const w = (tr - MOVE * (.72 + lag)) / 1500; if (w > 0 && w < 1) { c.strokeStyle = `rgba(246,235,205,${.55 * (1 - w)})`; c.lineWidth = 2; c.beginPath(); c.arc(0, 0, unit * (.4 + 1.65 * ease(w)), 0, TAU); c.stroke(); } }
-    c.restore();
-    const layer = [];
-    for (const d of dots) {
-      if (!d.on && !d.was) continue;
-      const out = ease((u - d.r * .1) / .3), into = ease((u - .5 - d.h * .2) / .28), m = out * (1 - into);
-      const alpha = d.was + (d.on - d.was) * (d.on ? clamp(out * 1.4) : clamp(u * 5)); if (alpha < .02) continue;
-      // The people, turning on the floor
-      const b = into > 0 || !d.was ? d.p : d.op; let x = b[0] * cy + b[2] * sy, y = b[1], z = b[2] * cy - b[0] * sy;
-      if (m > .001 && d.gr) {
-        const a = d.ga + spin * (2.6 - d.gr * .7) + m * 1.2, gx = Math.cos(a) * d.gr, g = Math.sin(a) * d.gr, lift = Math.sin(Math.PI * m) * .22;
-        x += (gx - x) * m; y += (1.02 + d.gy * st + g * ct - y) * m + lift * d.k; z += (g * st - d.gy * ct - z) * m;
-      }
-      const f = 5.4 / (5.4 - z); let X = cx + x * unit * f, Y = base - y * unit * f;
-      const dx = X - mx, dy = Y - my, near = dx * dx + dy * dy;
-      if (near < 6400) { const l = Math.sqrt(near) || 1, push = (1 - l / 80) ** 2 * 46; X += dx / l * push; Y += dy / l * push; }
-      const wave = still ? 1 : .8 + .2 * Math.sin(clock * .0021 - b[1] * 3.4 + b[0]), size = unit * (.082 + .012 * m) * f * (.9 + .25 * wave);
-      layer.push([z, X, Y, size, alpha * clamp(.72 + z * .3) * Math.min(1, wave + m * .2), d.on && (out > .55 || !d.was) ? d.c : d.oc]);
-    }
-    layer.sort((a, b) => a[0] - b[0]); // far dots first, so near ones cover them
-    for (const [, X, Y, size, alpha, k] of layer) { c.globalAlpha = alpha; c.drawImage(sprites[k], X - size, Y - size, size * 2, size * 2); }
-    c.globalAlpha = 1;
-    const p = still ? 1 : ease((u - .45) / .45); nums.forEach((b, k) => b.textContent = fmt(Math.round(from[k] + (all[q][k] - from[k]) * p)));
-  }
-  function tick(now) {
-    const dt = Math.min(48, now - (last || now)); last = now; tr += dt; clock += dt;
-    yaw += (px * .55 - yaw) * .06; pitch += (py * .25 - pitch) * .06;
-    if (playing && tr > MOVE + HOLD) show(q + 1);
-    draw(); frame = 0; wake();
-  }
-  // The loop runs only while visible and playing, or until a step has finished
-  function wake() { if (!frame && seen && W && !still && (playing || tr < MOVE + 1700)) frame = requestAnimationFrame(tick); else if (!frame) last = 0; }
+  let q = 0, playing = !still, seen = false, timer = 0;
+  function wait() { clearTimeout(timer); if (playing && seen) timer = setTimeout(() => show(q + 1), HOLD); }
   function show(i) {
-    from = nums.map(b => +b.textContent.replace(/,/g, "") || 0); q = (i + 10) % 10; tr = 0; deal();
+    q = (i + 10) % 10; const c = all[q], group = share(c).flatMap((n, k) => Array(n).fill(k));
+    people.forEach((s, j) => s.style.fill = COLORS[group[j]]); nums.forEach((b, k) => b.textContent = fmt(c[k]));
     const text = D.questions[q], at = text.indexOf(". "); $("#q-n").textContent = text.slice(0, at); $("#q-t").textContent = text.slice(at + 2);
-    cv.setAttribute("aria-label", `Three figures made of ${fmt(sum(all[q]))} dots, one per answer: ` + NAMES.map((n, k) => `${all[q][k]} ${n.toLowerCase()}`).join(", "));
-    if (still && W) draw(); wake();
+    box.setAttribute("aria-label", "100 people coloured by answer: " + share(c).map((n, k) => `${n}% ${NAMES[k].toLowerCase()}`).join(", ")); wait();
   }
-  function setPlay(on) { playing = on; const b = $("#pp"); b.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${on ? "M7 5h4v14H7zM14 5h4v14h-4z" : "M8 5l11 7-11 7z"}"/></svg>`; b.setAttribute("aria-label", on ? "Pause the animation" : "Play the animation"); wake(); }
+  function setPlay(on) { playing = on; const b = $("#pp"); b.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${on ? "M7 5h4v14H7zM14 5h4v14h-4z" : "M8 5l11 7-11 7z"}"/></svg>`; b.setAttribute("aria-label", on ? "Pause the questions" : "Play the questions"); wait(); }
   if (still) $("#pp").hidden = true;
-  $("#pp").onclick = () => setPlay(!playing);
-  $("#prev").onclick = () => show(q - 1); $("#next").onclick = () => show(q + 1);
-  const scene = $(".scene");
-  scene.addEventListener("pointermove", e => { if (e.pointerType !== "mouse") return; const b = cv.getBoundingClientRect(); mx = e.clientX - b.left; my = e.clientY - b.top; px = mx / b.width - .5; py = my / b.height - .5; });
-  scene.addEventListener("pointerleave", () => { mx = my = -999; px = py = 0; });
-  new ResizeObserver(() => {
-    const b = cv.getBoundingClientRect(), k = Math.min(2, devicePixelRatio || 1); if (!b.width || (b.width === W && b.height === H)) return;
-    W = b.width; H = b.height; cv.width = W * k; cv.height = H * k; c.setTransform(k, 0, 0, k, 0, 0); draw(); wake();
-  }).observe(cv);
+  $("#pp").onclick = () => setPlay(!playing); $("#prev").onclick = () => show(q - 1); $("#next").onclick = () => show(q + 1);
   show(0); setPlay(playing);
-  new IntersectionObserver(es => { seen = es[0].isIntersecting; wake(); }).observe(cv);
+  new IntersectionObserver(es => { seen = es[0].isIntersecting; wait(); }).observe(box);
 })();
 
 /* Objective 1: merge the stray spellings */
